@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========== Meta & Title ========== -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StrideStyle | Premium Footwear</title>
+
+    <!-- ========== Bootstrap CSS ========== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- ========== Font Awesome ========== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- ========== Google Fonts ========== -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+    <!-- ========== Custom CSS ========== -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-primary-custom">
+
+    <!-- ==================== HEADER SECTION ==================== -->
+    <header class="position-sticky top-0 z-3">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom py-4 py-md-3 py-sm-2 m-0 px-0">
+            <div class="container align-items-center nav-container">
+
+                <!-- ===== Logo ===== -->
+                <a class="navbar-brand fw-bolder fs-2 fs-sm-5 text-light p-1 m-0" href="#">
+          Stride<span class="text-secondary-custom">World</span>
+        </a>
+
+                <!-- ===== Icons + Toggler ===== -->
+                <div class="d-flex align-items-center gap-lg-3 ms-auto order-lg-3 gap-sm-2 gap-3 justify-content-sm-center">
+                    <input type="search" placeholder="Search for shoes..." class="rounded-4 text-light glass-bg px-2 py-1 search-box m-1 d-none d-sm-block">
+                    <a href="#" class="fs-5 fs-sm-6 text-gray-custom "><i class="fas fa-search  icon d-none d-sm-block"></i></a>
+                    <a href="#" class="fs-5 fs-sm-6 text-gray-custom "><i class="fas fa-shopping-cart icon  d-none d-sm-block"></i></a>
+                    <a href="#" class="fs-5 fs-sm-6 text-gray-custom "><i class="fas fa-user icon  d-none d-sm-block"></i></a>
+                    <!-- Navbar Toggler -->
+                    <button class="navbar-toggler border-0 text-light ms-2 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+                </div>
+
+                <!-- ===== Navbar Links ===== -->
+                <div class="collapse navbar-collapse justify-content-center order-lg-2" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0 d-flex gap-4">
+                        <li class="nav-item"><a class="nav-link text-gray-custom active fw-medium p-0 m-1" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-gray-custom fw-medium p-0 m-1" href="#">Men</a></li>
+                        <li class="nav-item"><a class="nav-link text-gray-custom fw-medium p-0 m-1" href="#">Women</a></li>
+                        <li class="nav-item"><a class="nav-link text-gray-custom fw-medium p-0 m-1" href="#">Kids</a></li>
+                        <li class="nav-item"><a class="nav-link text-gray-custom fw-medium p-0 m-1" href="#">Collections</a></li>
+                        <li class="nav-item"><a class="nav-link text-gray-custom fw-medium p-0 m-1" href="#">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO / CAROUSEL SECTION ==================== -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+
+        <!-- ===== Indicators ===== -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active rounded-circle mx-2 bg-white-50" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" class="rounded-circle mx-2 bg-white-50" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" class="rounded-circle mx-2 bg-white-50" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" class="rounded-circle mx-2 bg-white-50" aria-label="Slide 4"></button>
+        </div>
+
+        <!-- ===== Carousel Slides ===== -->
+        <div class="carousel-inner h-100">
+
+            <!-- === Slide 1 === -->
+            <div class="carousel-item active h-100">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=2012&q=80" class="d-block w-100 object-fit-cover h-100 carousel-img" alt="..." />
+                <div class="carousel-caption d-flex flex-column justify-content-center align-content-start h-100 text-start px-md-5">
+                    <h1 class="text-uppercase mb-4 fs-4 fs-md-1 carousel-title ">Step Into Style</h1>
+                    <p class="mb-3 mb-md-4 fs-4 fs-md-5 fw-light img-caption d-none d-sm-block text-light">
+                        Discover our premium collection of footwear crafted for comfort,<br />durability, and timeless design.
+                    </p>
+                    <a href="#" class="btn bg-secondary-custom text-white fw-semibold text-uppercase px-3 px-md-4 py-2 fs-7 fs-md-6 d-none d-sm-block">Shop Now</a>
+                    <a href="#" class="btn btn-2 bg-transparent text-white position-absolute bottom-0 start-0 mb-3 d-inline-block d-sm-none text-nowrap px-4 py-2 fs-6">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- === Slide 2 === -->
+            <div class="carousel-item h-100">
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=764&q=80" class="d-block w-100 object-fit-cover h-100 carousel-img" alt="..." />
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start px-md-5">
+                    <h1 class="text-uppercase mb-4 fs-4 fs-md-1 fs-sm-5 carousel-title">Urban Comfort</h1>
+                    <p class="mb-3 mb-md-4 fs-4 fs-md-5 fw-light img-caption d-none d-sm-block text-light">
+                        Experience the perfect blend of style and comfort with our urban<br />sneaker collection.
+                    </p>
+                    <a href="#" class="btn bg-secondary-custom text-white fw-semibold text-uppercase px-3 px-md-4 py-2 fs-7 fs-md-6 d-none d-sm-block">Explore Collection</a>
+                    <a href="#" class="btn btn-2 bg-transparent text-white position-absolute bottom-0 start-0 mb-3 d-inline-block d-sm-none text-nowrap px-4 py-2 fs-6">Explore Collection</a>
+                </div>
+            </div>
+
+            <!-- === Slide 3 === -->
+            <div class="carousel-item h-100">
+                <img src="https://images.unsplash.com/photo-1542280756-74b2f55e73ab?auto=format&fit=crop&w=1170&q=80" class="d-block w-100 object-fit-cover h-100 carousel-img" alt="..." />
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start px-md-5">
+                    <h1 class="text-uppercase fs-4 fs-md-1 fs-sm-5 carousel-title">Timeless<br />Elegance</h1>
+                    <p class="mb-3 mb-md-4 fs-4 fs-md-5 fw-light img-caption d-none d-sm-block text-light">
+                        Our heritage leather collection combines traditional craftsmanship<br />with modern comfort.
+                    </p>
+                    <a href="#" class="btn bg-secondary-custom text-white fw-semibold text-uppercase px-3 px-md-4 py-2 fs-7 fs-md-6 d-none d-sm-block">Discover More</a>
+                    <a href="#" class="btn btn-2 bg-transparent text-white position-absolute bottom-0 start-0 mb-3 d-inline-block d-sm-none text-nowrap px-4 py-2 fs-6">Discover More</a>
+                </div>
+            </div>
+
+            <!-- === Slide 4 === -->
+            <div class="carousel-item h-100">
+                <img src="https://images.unsplash.com/photo-1605034313761-73ea4a0cfbf3?auto=format&fit=crop&w=880&q=80" class="d-block w-100 object-fit-cover h-100 carousel-img" alt="..." />
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start px-md-5">
+                    <h1 class="text-uppercase mb-4 fs-4 fs-md-1 fs-sm-5 carousel-title">Adventure<br />Awaits</h1>
+                    <p class="mb-3 mb-md-4 fs-4 fs-md-5 fw-light img-caption d-none d-sm-block text-light">
+                        Conquer any terrain with our durable and comfortable hiking and<br />outdoor footwear.
+                    </p>
+                    <a href="#" class="btn bg-secondary-custom text-white fw-semibold text-uppercase px-3 px-md-4 py-2 fs-7 fs-md-6 d-none d-sm-block">Get Outdoors</a>
+                    <a href="#" class="btn btn-2 bg-transparent text-white position-absolute bottom-0 mb-sm-2 start-0 mb-3 d-inline-block d-sm-none text-nowrap px-4 py-2 fs-6">Get Outdoors</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Carousel Controls ===== -->
+        <button class="carousel-control-prev start-0" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+        <button class="carousel-control-next end-0" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+
+    <!-- ==================== FEATURED PRODUCTS SECTION ==================== -->
+    <section class="featured--section py-5 bg-primary-custom text-center">
+        <h2 class="fs-1 text-center mb-3 text-light pt-3 heading position-relative display-inline-block">Featured Products</h2>
+
+        <div class="container-fluid text-center my-5 px-3 px-md-5">
+
+            <!-- ===== Row 1 ===== -->
+            <div class="row g-5 mx-0">
+                <!-- Card 1 -->
+                <div class="col col-12 col-md-6 col-lg-4">
+                    <div class="card rounded-3 bg-primary-custom overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=764&q=80" class="card-img-top object-fit-cover" alt="..." />
+                        <div class="card-body bg-dark-custom text-light">
+                            <h3 class="card-title text-start">Velocity Runner</h3>
+                            <p class="card-text text-secondary-custom text-start fw-semibold">$149.99</p>
+                            <div class="d-flex flex-column flex-md-row justify-content-between mt-3">
+                                <a href="#" class="text-decoration-none bg-dark-custom view-btn text-light card-btn-1 border border-white px-3 py-2 rounded mb-3">Quick View</a>
+                                <a href="#" class="rounded text-decoration-none bg-light-custom card-btn-2 text-dark px-3 mb-3 mt-sm-0 py-2">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col col-12 col-md-6 col-lg-4">
+                    <div class="card rounded-3 bg-primary-custom overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1542280756-74b2f55e73ab?auto=format&fit=crop&w=1170&q=80" class="card-img-top object-fit-cover" alt="..." />
+                        <div class="card-body bg-dark-custom text-light">
+                            <h3 class="card-title text-start">Heritage Leather</h3>
+                            <p class="card-text text-secondary-custom text-start fw-semibold">$189.99</p>
+                            <div class="d-flex flex-column flex-md-row justify-content-between mt-3">
+                                <a href="#" class="text-decoration-none bg-dark-custom view-btn text-light card-btn-1 border border-white px-3 py-2 rounded mb-3">Quick View</a>
+                                <a href="#" class="rounded text-decoration-none bg-light-custom card-btn-2 text-dark px-3 py-2 mb-3 mt-sm-0">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col col-12 col-md-6 col-lg-4">
+                    <div class="card rounded-3 bg-primary-custom overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=1025&q=80" class="card-img-top object-fit-cover" alt="..." />
+                        <div class="card-body bg-dark-custom text-light">
+                            <h3 class="card-title text-start">Urban Sneaker</h3>
+                            <p class="card-text text-secondary-custom text-start fw-semibold">$129.99</p>
+                            <div class="d-flex flex-column flex-md-row justify-content-between mt-3">
+                                <a href="#" class="text-decoration-none bg-dark-custom view-btn text-light card-btn-1 border border-white px-3 py-2 rounded mb-3">Quick View</a>
+                                <a href="#" class="rounded text-decoration-none bg-light-custom card-btn-2 text-dark px-3 py-2 mb-3 mt-sm-0">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Row 2 ===== -->
+            <div class="row g-5 my-2 mx-0">
+
+                <!-- Card 4 -->
+                <div class="col col-12 col-md-6 col-lg-4">
+                    <div class="card rounded-3 bg-primary-custom overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1605034313761-73ea4a0cfbf3?auto=format&fit=crop&w=880&q=80" class="card-img-top object-fit-cover" alt="..." />
+                        <div class="card-body bg-dark-custom text-light">
+                            <h3 class="card-title text-start">Trial Master</h3>
+                            <p class="card-text text-secondary-custom text-start fw-semibold">$199.99</p>
+                            <div class="d-flex flex-column flex-md-row justify-content-between mt-3">
+                                <a href="#" class="text-decoration-none bg-dark-custom view-btn text-light card-btn-1 border border-white px-3 py-2 rounded mb-3">Quick View</a>
+                                <a href="#" class="rounded text-decoration-none bg-light-custom card-btn-2 text-dark px-3 py-2 mb-3 mt-sm-0">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col col-12 col-md-6 col-lg-4">
+                    <div class="card rounded-3 bg-primary-custom overflow-hidden shadow-lg">
+                        <img src="https://starlet.pk/cdn/shop/articles/457096566_816328697331693_5537305557894720667_n_70e662a9-a9f4-4b2b-8ba7-3217aa6dd055.jpg?v=1740545518" class="card-img-top object-fit-cover" alt="..." />
+                        <div class="card-body bg-dark-custom text-light">
+                            <h3 class="card-title text-start">Nova Trekker</h3>
+                            <p class="card-text text-secondary-custom text-start fw-semibold">$119.99</p>
+                            <div class="d-flex flex-column flex-md-row justify-content-between mt-3">
+                                <a href="#" class="text-decoration-none bg-dark-custom view-btn text-light card-btn-1 border border-white px-3 py-2 rounded mb-3">Quick View</a>
+                                <a href="#" class="rounded text-decoration-none bg-light-custom card-btn-2 text-dark px-3 py-2 mb-3 mt-sm-0">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col col-12 col-md-6 col-lg-4">
+                    <div class="card rounded-3 bg-primary-custom overflow-hidden shadow-lg">
+                        <img src="https://www.shutterstock.com/image-photo/bologna-italy-october-2022-brand-600nw-2393972593.jpg" class="card-img-top object-fit-cover" alt="..." />
+                        <div class="card-body bg-dark-custom text-light">
+                            <h3 class="card-title text-start">AeroStride Flex</h3>
+                            <p class="card-text text-secondary-custom text-start fw-semibold">$179.99</p>
+                            <div class="d-flex flex-column flex-md-row justify-content-between mt-3">
+                                <a href="#" class="text-decoration-none bg-dark-custom view-btn text-light card-btn-1 border border-white px-3 py-2 rounded mb-3">Quick View</a>
+                                <a href="#" class="rounded text-decoration-none bg-light-custom card-btn-2 text-dark px-3 py-2 mb-3 mt-sm-0">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== BRAND STORY ==================== -->
+    <section class="brand-story-section py-5 overflow-hidden bg-dark-custom mb-5">
+        <div class="container-fluid py-3">
+            <div class="row align-items-center">
+                <!-- TEXT COLUMN -->
+                <div class="col-lg-6 order-2 order-lg-1 mt-4 mt-lg-0 px-4 px-md-5">
+                    <h2 class="position-relative text-light fs-1">Our Story</h2>
+                    <p class="text-light fs-7 fs-sm-6 mb-sm-4 story-text mb-1">Founded in 2010, StrideStyle began with a simple mission: to create footwear that combines exceptional comfort with timeless design. Our founders, passionate about both fashion and function, noticed a gap in the market for premium
+                        shoes that didn't compromise on either.</p>
+                    <p class="text-light fs-7 story-text mb-1 fs-sm-6 mb-sm-4">Each StrideStyle shoe is crafted using the finest materials and innovative technologies. We partner with skilled artisans who share our commitment to quality, ensuring every pair meets our exacting standards.</p>
+                    <p class="text-light fs-7 story-text mb-1 fs-sm-6 mb-sm-4">Today, we continue to push boundaries in footwear design while staying true to our core values of craftsmanship, sustainability, and customer satisfaction.</p>
+                    <a href="#" class="btn bg-secondary-custom text-light px-2 py-2 fw-semibold px-sm-5 ">Learn More</a>
+                </div>
+                <!-- IMAGE COLUMN -->
+                <div class="col-lg-6 order-1 order-lg-2 mb-5 mt-lg-0 px-4 px-md-5 float-lg ">
+                    <img src="https://i.pinimg.com/736x/61/02/81/610281ec0c511a44551f4c251467bedb.jpg" alt="" class="img-fluid rounded-3 w-100 h-100 object-fit-cover shadow-lg story-img" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== COLLECTIONS ==================== -->
+    <section class="collection bg-primary-custom py-5 mt-5 justify-content-center">
+        <h2 class="heading text-light fs-1 fw-bold position-relative text-center">Our Collections</h2>
+        <div class="container-fluid px-5">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-5 justify-content-center">
+                <div class="col mb-1">
+                    <div class=" border-custom  p-0 position-relative  rounded-3 overflow-hidden bg-primary-custom collection-card">
+                        <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="" class="img-fluid rounded-3 w-100 h-100 object-fit-cover">
+                        <div class="collection-overlay position-absolute bottom-0 start-0 d-flex align-items-end  justify-content-center text-light w-100 h-100 p-3 ">
+                            <div class="fs-3 fw-semibold p-2">
+                                Running</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col mb-1">
+                    <div class=" p-0 border-custom position-relative  rounded-3 overflow-hidden bg-primary-custom collection-card cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80" alt="" class="img-fluid rounded-3 w-100 h-100 object-fit-cover">
+                        <div class="collection-overlay position-absolute bottom-0 start-0 d-flex align-items-end  justify-content-center text-light w-100 h-100 p-3">
+                            <div class="fs-3 fw-semibold p-2">
+                                Casual</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col mb-1">
+                    <div class="p-0 border-custom  position-relative  rounded-3 overflow-hidden bg-primary-custom collection-card cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1463100099107-aa0980c362e6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="" class="img-fluid rounded-3 w-100 h-100 object-fit-cover">
+                        <div class="collection-overlay position-absolute bottom-0 start-0 d-flex align-items-end justify-content-center text-light w-100 h-100 p-3">
+                            <div class="fs-3 fw-semibold p-2">
+                                Formal</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col mb-1">
+                    <div class="p-0 border-custom position-relative  rounded-3 overflow-hidden bg-primary-custom collection-card cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1112&q=80" alt="" class="img-fluid rounded-3 w-100 h-100 object-fit-cover">
+                        <div class="collection-overlay position-absolute bottom-0 start-0 d-flex align-items-end justify-content-center text-light w-100 h-100 p-3 p-2">
+                            <div class="fs-3 fw-semibold">
+                                Sports</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="testimonials bg-dark-custom pb-5 pt-5">
+        <h2 class="heading text-light fs-1 fw-bold position-relative text-center pt-5">What Our Customers Say</h2>
+        <div class="container pt-5 mt-5">
+            <div class="row g-4 d-flex align-items-stretch">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6 col-12 d-flex">
+                    <div class="glass-bg rounded-4 testimonial-card flex-fill p-4 d-flex flex-column">
+                        <p class="text-light flex-grow-1 fst-italic text-gray-custom"><q>I've never worn more comfortable shoes! The craftsmanship is exceptional, and they've held up beautifully after months of daily wear.</q></p>
+                        <div class="author-info mt-3 d-flex gap-3 align-items-center">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson" class="rounded-circle" width="50" height="50">
+                            <div>
+                                <h4 class="text-light fs-4">Sarah Johnson</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6 col-12 d-flex">
+                    <div class="glass-bg rounded-4 testimonial-card flex-fill p-4 d-flex flex-column">
+                        <p class="text-light flex-grow-1  fst-italic text-gray-custom"><q>As someone who's on their feet all day, comfort is my top priority. StrideStyle delivers both comfort and style in spades. Highly recommended!</q></p>
+                        <div class="author-info mt-3 d-flex gap-3 align-items-center">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen" class="rounded-circle" width="50" height="50">
+                            <div>
+                                <h4 class="text-light fs-4">Michael Chen</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6 col-12 d-flex">
+                    <div class="glass-bg rounded-4 testimonial-card flex-fill p-4 d-flex flex-column">
+                        <p class="text-light flex-grow-1 fst-italic text-gray-custom"><q>The attention to detail in every StrideStyle shoe is remarkable. I appreciate that they use sustainable materials without compromising on quality.</q></p>
+                        <div class="author-info mt-3 d-flex gap-3 align-items-center">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma Rodriguez" class="rounded-circle" width="50" height="50">
+                            <div>
+                                <h4 class="text-light fs-4">Emma Rodriguez</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Newsletter Section -->
+    <section class="newsletter p-5 text-center">
+        <div class="container newsletter-content ">
+            <h2 class="text-center text-light pt-5 fs-1 fw-semibold">Stay in Stride</h2>
+            <p class="text-center text-gray-custom mb-5">Subscribe to our newsletter for exclusive offers, new arrivals, and style inspiration.</p>
+            <div class="newsletter-form d-flex gap-0 pb-5 ">
+                <input type="email" name="email" id="email" placeholder="Your email address" class="text-gray-custom p-3  bg-dark-custom flex-fill">
+                <button type="button" class="bg-secondary-custom px-4 py-0 text-light text-center border-0 rounded-end ">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section  -->
+    <footer class="bg-dark-custom text-light pt-5 ">
+        <div class="container pt-5">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-3 pb-3">
+                    <h5 class=" fs-5 fw-semibold  footer-heading">Style<span class="text-secondary-custom">Style</span></h5>
+                    <p class="mt-3">Premium footwear crafted for comfort, durability, and timeless design. Step into style with StrideStyle.</p>
+                    <div class="d-flex mt-3 gap-1 social-icons mb-5">
+                        <a href="#" class="d-flex align-items-center justify-content-center text-light glass-bg me-2 bg-opacity-10 rounded-circle  border-0 " style="width:36px; height:36px; transition:.3s; "><i class="fab fa-facebook-f "></i></a>
+                        <a href="#" class="d-flex align-items-center justify-content-center text-light glass-bg  rounded-circle  border-0 me-2 bg-opacity-10 " style="width:36px; height:36px; transition:.3s;"><i class="fab fa-twitter "></i></a>
+                        <a href="#" class="d-flex align-items-center justify-content-center text-light glass-bg  rounded-circle  border-0 me-2 bg-opacity-10" style="width:36px; height:36px; transition:.3s;"><i class="fab fa-instagram "></i></a>
+                        <a href="#" class="d-flex align-items-center justify-content-center text-light glass-bg  rounded-circle  border-0 me-2 bg-opacity-10" style="width:36px; height:36px; transition:.3s;"><i class="fab fa-pinterest "></i></a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 pb-3">
+                    <h5 class="footer-heading position-relative fs-5">Quick Links</h5>
+                    <div class="d-flex flex-column gap-2 px-4">
+                        <a href="#" class="footer-links text-gray-custom">Home</a>
+                        <a href="#" class="footer-links text-gray-custom">Shop</a>
+                        <a href="#" class="footer-links text-gray-custom">About US</a>
+                        <a href="#" class="footer-links text-gray-custom">Collections</a>
+                        <a href="#" class="footer-links text-gray-custom">Blog</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 pb-3">
+                    <h5 class="footer-heading position-relative fs-5">Customer Service</h5>
+                    <div class="d-flex flex-column gap-2 px-4">
+                        <a href="#" class="footer-links text-gray-custom">Contact Us</a>
+                        <a href="#" class="footer-links text-gray-custom">Shipping & Returns</a>
+                        <a href="#" class="footer-links text-gray-custom">Size Guide</a>
+                        <a href="#" class="footer-links text-gray-custom">FAQ</a>
+                        <a href="#" class="footer-links text-gray-custom">Privacy Policy</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 pb-3">
+                    <h5 class="footer-heading position-relative fs-5 ">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt mt-3"></i> 123 Fashion Ave, New York, NY</li>
+                        <li><i class="fas fa-phone mt-3"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope mt-3"></i> info@stridestyle.com</li>
+                    </ul>
+                </div>
+                <hr class="glass-bg ">
+                <span class="text-center text-gray-custom footer-bottom pb-4">© 2025 StrideStyle. By Imam Bux. All rights reserved.</span>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

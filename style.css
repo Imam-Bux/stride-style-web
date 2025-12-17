@@ -1,0 +1,488 @@
+/*  🎨 GLOBAL VARIABLES
+   ========================================= */
+    
+:root {
+--primary-color: #0f172a;
+--secondary-color: #f43f5e;
+--accent-color: #e2e8f0;
+--light: #f8fafc;
+--dark: #1e293b;
+--gray: #94a3b8;
+--glass-bg: #ffffff0d;
+--transition: all 0.3s ease;
+--stars: gold;
+    }
+    /* =========================================
+   🧍 BODY & TYPOGRAPHY
+   ========================================= */
+    
+    body {
+        font-family: 'Open Sans', sans-serif;
+        line-height: 1.6;
+        color: var(--dark);
+        background-color: var(--primary-color);
+        overflow-x: hidden;
+    }
+    
+    a {
+        text-decoration: none !important;
+    }
+    
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        line-height: 1.3;
+    }
+    /* =========================================
+   🧭 HEADER / NAVBAR
+   ========================================= */
+    
+    header {
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    /* ---- Navbar Links ---- */
+    
+    .nav-link {
+        position: relative;
+    }
+    
+    .nav-link::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background: var(--secondary-color);
+        transition: var(--transition);
+    }
+    
+    .nav-link:hover::after {
+        width: 100%;
+        bottom: 4px;
+    }
+    
+    .nav-link:hover {
+        color: var(--light) !important;
+    }
+    /* =========================================
+   🌈 COLOR UTILITIES
+   ========================================= */
+    
+    .bg-primary-custom {
+        background: var(--primary-color) !important;
+    }
+    
+    .bg-dark-custom {
+        background: var(--dark) !important;
+    }
+    
+    .bg-secondary-custom {
+        background: var(--secondary-color) !important;
+    }
+    
+    .bg-light-custom {
+        background: var(--light) !important;
+    }
+    
+    .glass-bg {
+        background: var(--glass-bg) !important;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .text-secondary-custom {
+        color: var(--secondary-color) !important;
+    }
+    
+    .text-gray-custom {
+        color: var(--gray) !important;
+    }
+    
+    .border-custom {
+        border-color: rgba(255, 255, 255, 0.1) !important;
+    }
+    /* =========================================
+   🧩 ICONS
+   ========================================= */
+    
+    .icon:hover {
+        color: var(--secondary-color);
+    }
+    /* =========================================
+   🎠 CAROUSEL
+   ========================================= */
+    
+    .carousel {
+        height: 85vh !important;
+    }
+    
+    .carousel-img {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(0.7);
+    }
+    
+    .carousel-caption {
+        left: 10%;
+        right: auto;
+    }
+    
+    .carousel-caption h1 {
+        font-size: 3.5rem !important;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    
+    .img-caption {
+        color: var(--accent-color) !important;
+    }
+    
+    .carousel-caption a {
+        letter-spacing: 1px !important;
+        border-radius: 4px !important;
+        align-self: flex-start !important;
+    }
+    /* ---- Controls ---- */
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 5%;
+    }
+    /* ---- Indicators ---- */
+    
+    .carousel-indicators button {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .carousel-indicators button.active {
+        background-color: var(--secondary-color);
+    }
+    /* =========================================
+   🔘 BUTTONS
+   ========================================= */
+    
+    .btn:hover {
+        background-color: var(--secondary-color);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(244, 63, 94, 0.3);
+    }
+    /* Transparent outline style (secondary button) */
+    
+    .btn-2 {
+        background: transparent !important;
+        border: 5px solid var(--secondary-color) !important;
+    }
+    /* =========================================
+   💳 PRODUCT CARDS
+   ========================================= */
+    
+    .card {
+        transition: var(--transition);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .card img {
+        height: 250px;
+        object-fit: cover;
+    }
+    /* ---- Card Hover ---- */
+    
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        border-color: rgba(255, 255, 255, 0.2);
+    }
+    
+    .card:hover>img {
+        transform: scale(1.05) !important;
+        transition: transform 0.4s ease;
+    }
+    /* ---- Card Buttons ---- */
+    
+    .card-btn-1:hover {
+        background: var(--light) !important;
+        color: var(--dark) !important;
+        transform: translateY(-3px) !important;
+        transition: var(--transition) !important;
+    }
+    
+    .card-btn-2:hover {
+        background: var(--secondary-color) !important;
+        color: var(--light) !important;
+        border: none !important;
+        box-shadow: none !important;
+        transform: translateY(-3px);
+        transition: var(--transition) !important;
+    }
+    /* =========================================
+   🏷️ SECTION HEADINGS
+   ========================================= */
+    
+    .heading::after {
+        content: "";
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 3px;
+        background-color: var(--secondary-color);
+    }
+    
+    .carousel-item::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+        z-index: 1;
+    }
+    
+    .carousel-caption {
+        z-index: 2;
+    }
+    
+    .card:hover img {
+        transform: scale(1.05);
+        transition: transform 0.5s ease;
+    }
+    
+    .card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+    
+    .card-body {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    
+    .search-box {
+        width: 200px;
+        transition: width 0.3s ease;
+    }
+    
+    .search-box:focus {
+        width: 260px;
+    }
+    
+    .brand-story-section {
+        height: auto !important;
+    }
+    .nav-container{
+        flex-direction: row !important;
+    }
+    /* =========================================
+   📱 RESPONSIVE TWEAKS
+   ========================================= */
+   @media screen and (max-width:750px) {
+        .carousel-caption .carousel-title{
+        font-size: 3rem !important;}
+        .carousel-caption p{
+            font-size: 1.1rem !important;
+        }
+        .carousel{
+        height: 85vh !important;
+    }
+    
+    }
+    @media screen and (max-width: 500px) {
+        .navbar>div {
+            flex-direction: column;
+            align-items: center;
+        }
+        .carousel-caption a {
+            justify-content: flex-end !important;
+            bottom: 0;
+        }
+    .newsletter .newsletter-form{
+       flex-direction: column !important;
+       gap: 10px !important;
+    }
+    .newsletter-form button{
+        border-radius: 6px !important;
+    }
+    .newsletter-form input{
+        border-radius: 4px !important;
+        padding: 0.7rem !important;
+    }
+    .carousel-title{
+        font-size: 2rem !important;
+        width: 300px !important;
+    }
+    
+
+    .navbar-toggler{
+        display: inline !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .navbar-brand{
+        display: inline !important;
+        margin: 0 !important;
+        padding: 0 !important;}
+    }
+    
+    
+
+    
+    @keyframes floatY {
+        0% {
+            transform: translateY(0);
+        }
+        25% {
+            transform: translateY(90px);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+        75% {
+            transform: translateY(30px);
+        }
+        100% {
+            transform: translateY(0);
+        }
+    }
+    
+    .story-text {
+        line-height: 1.8 !important;
+    }
+    
+    @media (min-width: 992px) {
+        .float-lg img {
+            animation: floatY 10s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+        }
+    }
+    
+    .story-img {
+        max-height: 390px !important;
+        width: 100% !important;
+    }
+    
+    .collection {
+        height: auto !important;
+    }
+    
+    .collection-card {
+        height: 300px !important;
+    }
+    
+    .collection img {
+        transition: var(--transition);
+    }
+    
+    .collection-card:hover img {
+        transform: scale(1.05) !important;
+    }
+    
+    .collection-overlay {
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.8));
+    }
+    
+    .collection-card:hover .collection-overlay {
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.9)) !important;
+        cursor: pointer;
+    }
+    
+    .testimonial-card {
+        background: var(--glass-bg)!important;
+        backdrop-filter: blur(10px) !important;
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        transition: var(--transition) !important;
+    }
+    
+    .testimonial-card:hover {
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        transform: translateY(-5px);
+    }
+    
+    .author-info img {
+        width: 50px !important;
+        height: 50px !important;
+        border: 2px solid var(--secondary-color) !important;
+        object-fit: cover !important;
+    }
+    
+    .stars {
+        color: var(--stars) !important;
+    }
+    
+    .newsletter {
+        height: auto !important;
+    }
+    
+    .newsletter-content {
+        max-width: 600px !important;
+    }
+    
+    .newsletter-form input {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 4px 0 0 4px;
+        font-family: 'Open Sans', sans-serif;
+    }
+    
+    .newsletter-form button {
+        transition: var(--transition);
+        cursor: pointer;
+    }
+    
+    .newsletter-form button:hover {
+        background-color: #e11d48 !important;
+    }
+    
+    .social-icons a {
+        width: 36px !important;
+        height: 36px !important;
+        transition: var(--transition) !important;
+        border-radius: 50% !important;
+    }
+    
+    .social-icons a:hover {
+        background-color: var(--secondary-color) !important;
+        transform: translateY(-3px);
+    }
+    
+    .footer-links:hover {
+        transition: var(--transition) !important;
+        color: var(--secondary-color) !important;
+        padding-left: 5px !important;
+    }
+    
+    .footer-heading {
+        position: relative;
+        padding-bottom: 10px;
+        margin-bottom: 1rem;
+        font-weight: 600;
+    }
+    
+    .footer-heading::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 2px;
+        background-color: var(--bs-danger);
+        /* or your brand color */
+        border-radius: 2px;
+    }
+    
+    .footer-bottom {
+        font-size: 0.9rem !important;
+    }
+    
